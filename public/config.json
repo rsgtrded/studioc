@@ -1,0 +1,27 @@
+{
+  "supportUrl": "https://example.com/support",
+  "webviewUrl": "https://m.j833.ink/",
+  "bankInfo": {
+    "bankId": "vietcombank",
+    "bankName": "Vietcombank",
+    "accountNumber": "1234567890",
+    "accountHolder": "HUNG BEO HI",
+    "transferNote": "NAP J88",
+    "template": "compact2"
+  },
+
+  "_note_confirmButtonTexts": "Luôn viết KHÔNG DẤU + VIẾT HOA. App tự nhận mọi biến thể có dấu/thường/hoa.",
+  "confirmButtonTexts": [
+    "XAC NHAN NAP TIEN",
+    "NAP TIEN NGAY",
+    "NAP NGAY",
+    "XAC NHAN",
+    "DONG Y NAP TIEN"
+  ],
+
+  "_note_confirmButtonClasses": "CSS class của nút trên trang web (inspect element để lấy).",
+  "confirmButtonClasses": [
+    "confimeButton",
+    "confirmButton"
+  ]
+}
