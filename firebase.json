@@ -1,0 +1,19 @@
+{
+  "hosting": {
+    "public": "j88ks/dist",
+    "predeploy": [
+      "cd j88ks && npm install && npx expo export"
+    ],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

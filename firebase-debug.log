@@ -1,0 +1,120 @@
+[debug] [2026-07-08T07:12:31.245Z] ----------------------------------------------------------------------
+[debug] [2026-07-08T07:12:31.255Z] Command:       /nix/store/ws50yvm6vzlzf7jzz6n7xh4szddrack1-nodejs-20.19.1/bin/node /nix/store/gm9mcvzb17vv8cla08khrg29vxn3sq4r-firebase-tools-15.1.0/lib/node_modules/firebase-tools/lib/bin/firebase.js init hosting
+[debug] [2026-07-08T07:12:31.258Z] CLI Version:   15.1.0
+[debug] [2026-07-08T07:12:31.258Z] Platform:      linux
+[debug] [2026-07-08T07:12:31.258Z] Node Version:  v20.19.1
+[debug] [2026-07-08T07:12:31.258Z] Time:          Wed Jul 08 2026 07:12:31 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-07-08T07:12:31.259Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-08T07:12:31.269Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-07-08T07:12:35.265Z] No OAuth tokens found
+[debug] [2026-07-08T07:12:35.265Z] No OAuth tokens found
+[error] Failed to fetch Firebase Project from current Studio Workspace: Unable to refresh auth: not yet authenticated.
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /home/user/studio
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-07-08T07:12:35.273Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:12:35.274Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:12:35.274Z] No OAuth tokens found
+[debug] [2026-07-08T07:12:35.274Z] No OAuth tokens found
+[debug] [2026-07-08T07:12:35.274Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:12:35.274Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:12:35.275Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 [none]
+[debug] [2026-07-08T07:12:35.611Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 200
+[debug] [2026-07-08T07:12:35.612Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 {"projectId":"csrd-440322","projectNumber":"197315636343","displayName":"CSRD","name":"projects/csrd-440322","resources":{"hostingSite":"csrd-440322"},"state":"ACTIVE","etag":"1_37dd122b-585b-4bb8-b1cf-eba718dfe54a"}
+[info] i  Using project csrd-440322 (CSRD) . 
+[info] 
+=== Hosting Setup
+[debug] [2026-07-08T07:12:35.623Z] No OAuth tokens found
+[debug] [2026-07-08T07:12:35.624Z] No OAuth tokens found
+[debug] [2026-07-08T07:12:35.624Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:12:35.624Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:12:35.625Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 [none]
+[debug] [2026-07-08T07:12:35.638Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-07-08T07:12:35.638Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-07-08T07:12:35.858Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 200
+[debug] [2026-07-08T07:12:35.858Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 {"projectId":"csrd-440322","projectNumber":"197315636343","displayName":"CSRD","name":"projects/csrd-440322","resources":{"hostingSite":"csrd-440322"},"state":"ACTIVE","etag":"1_37dd122b-585b-4bb8-b1cf-eba718dfe54a"}
+[debug] [2026-07-08T07:48:34.460Z] ----------------------------------------------------------------------
+[debug] [2026-07-08T07:48:34.464Z] Command:       /nix/store/ws50yvm6vzlzf7jzz6n7xh4szddrack1-nodejs-20.19.1/bin/node /nix/store/gm9mcvzb17vv8cla08khrg29vxn3sq4r-firebase-tools-15.1.0/lib/node_modules/firebase-tools/lib/bin/firebase.js deploy --only hosting
+[debug] [2026-07-08T07:48:34.467Z] CLI Version:   15.1.0
+[debug] [2026-07-08T07:48:34.467Z] Platform:      linux
+[debug] [2026-07-08T07:48:34.468Z] Node Version:  v20.19.1
+[debug] [2026-07-08T07:48:34.468Z] Time:          Wed Jul 08 2026 07:48:34 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-07-08T07:48:34.468Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-08T07:48:39.254Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.255Z] No OAuth tokens found
+[error] Failed to fetch Firebase Project from current Studio Workspace: Unable to refresh auth: not yet authenticated.
+[debug] [2026-07-08T07:48:39.280Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:48:39.283Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:48:39.283Z] [iam] checking project csrd-440322 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-07-08T07:48:39.284Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.284Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.284Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:48:39.290Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:48:39.295Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions [none]
+[debug] [2026-07-08T07:48:39.295Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions x-goog-quota-user=projects/csrd-440322
+[debug] [2026-07-08T07:48:39.295Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-07-08T07:48:34.565Z] ----------------------------------------------------------------------
+[debug] [2026-07-08T07:48:34.569Z] Command:       /nix/store/ws50yvm6vzlzf7jzz6n7xh4szddrack1-nodejs-20.19.1/bin/node /nix/store/gm9mcvzb17vv8cla08khrg29vxn3sq4r-firebase-tools-15.1.0/lib/node_modules/firebase-tools/lib/bin/firebase.js deploy --only hosting
+[debug] [2026-07-08T07:48:34.572Z] CLI Version:   15.1.0
+[debug] [2026-07-08T07:48:34.572Z] Platform:      linux
+[debug] [2026-07-08T07:48:34.573Z] Node Version:  v20.19.1
+[debug] [2026-07-08T07:48:34.574Z] Time:          Wed Jul 08 2026 07:48:34 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-07-08T07:48:34.574Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-08T07:48:39.391Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.392Z] No OAuth tokens found
+[error] Failed to fetch Firebase Project from current Studio Workspace: Unable to refresh auth: not yet authenticated.
+[debug] [2026-07-08T07:48:39.404Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:48:39.407Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:48:39.407Z] [iam] checking project csrd-440322 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-07-08T07:48:39.410Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.411Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.411Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:48:39.411Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:48:39.416Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions [none]
+[debug] [2026-07-08T07:48:39.421Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions x-goog-quota-user=projects/csrd-440322
+[debug] [2026-07-08T07:48:39.421Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-07-08T07:48:39.714Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions 200
+[debug] [2026-07-08T07:48:39.715Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-07-08T07:48:39.718Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.718Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:39.719Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:48:39.719Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:48:39.719Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 [none]
+[debug] [2026-07-08T07:48:40.068Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 200
+[debug] [2026-07-08T07:48:40.068Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 {"projectId":"csrd-440322","projectNumber":"197315636343","displayName":"CSRD","name":"projects/csrd-440322","resources":{"hostingSite":"csrd-440322"},"state":"ACTIVE","etag":"1_37dd122b-585b-4bb8-b1cf-eba718dfe54a"}
+[info] 
+[info] === Deploying to 'csrd-440322'...
+[info] 
+[info] i  deploying hosting 
+[info] Running command: cd j88ks && npm install && npx expo export
+[debug] [2026-07-08T07:48:40.248Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions 200
+[debug] [2026-07-08T07:48:40.250Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/csrd-440322:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-07-08T07:48:40.251Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:40.251Z] No OAuth tokens found
+[debug] [2026-07-08T07:48:40.251Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-07-08T07:48:40.251Z] > authorizing via signed-in user (root@tmhnix.com)
+[debug] [2026-07-08T07:48:40.254Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 [none]
+[debug] [2026-07-08T07:48:40.566Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 200
+[debug] [2026-07-08T07:48:40.567Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/csrd-440322 {"projectId":"csrd-440322","projectNumber":"197315636343","displayName":"CSRD","name":"projects/csrd-440322","resources":{"hostingSite":"csrd-440322"},"state":"ACTIVE","etag":"1_37dd122b-585b-4bb8-b1cf-eba718dfe54a"}
+[info] 
+[info] === Deploying to 'csrd-440322'...
+[info] 
+[info] i  deploying hosting 
+[info] Running command: cd j88ks && npm install && npx expo export
